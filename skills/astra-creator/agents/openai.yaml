@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra 创作助手"
+  short_description: "从具名作品库中匹配制作方法，完成、验收并修改自己的创作。"
+  default_prompt: "用 $astra-creator 先匹配适合我手头素材的案例，给我能实际打开的小样，检查后再完善。"
